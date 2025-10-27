@@ -8,7 +8,7 @@ const PORT = process.env.PORT || 5000;
 
 // Basic middleware
 app.use(cors({
-  origin: process.env.CLIENT_URL || 'http://localhost:3000',
+  origin: process.env.CLIENT_URL || 'https://backend-nuq2.onrender.com',
   credentials: true
 }));
 app.use(express.json());
@@ -97,3 +97,4 @@ app.listen(PORT, () => {
   if (ratingRoutes) console.log('  - /api/ratings (ratingRoutes)');
   if (classRoutes) console.log('  - /api/classes (classRoutes)');
 });
+
